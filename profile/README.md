@@ -37,9 +37,9 @@ At [mozilla.ai](https://mozilla.ai), we believe the next generation of AI soluti
 
 ## Latest news
 <!-- latest-news:start -->
+- [What Devs Wilding Hackathon taught us about Otari](https://blog.mozilla.ai/what-devs-wilding-hackathon-taught-us-about-otari/) (Dec 04, 2026)
+- [How to plug an open-weight model into your coding agent](https://blog.mozilla.ai/how-to-plug-an-open-weight-model-into-your-coding-agent/) (Nov 12, 2026)
+- [Otari Subscriptions: Making open-weight models the easy choice for coding](https://blog.mozilla.ai/otari-subscriptions-making-open-weight-models-the-easy-choice-for-coding/) (Nov 06, 2026)
+- [Otari by Mozilla AI: your operating system for AI governance](https://blog.mozilla.ai/otari-by-mozilla-ai-your-operating-system-for-ai-governance/) (Nov 04, 2026)
 - [Who searches the web for your agent?](https://blog.mozilla.ai/who-searches-the-web-for-your-agent/) (Oct 19, 2026)
-- [Building the Missing Half](https://blog.mozilla.ai/building-the-missing-half/) (Oct 13, 2026)
-- [Mistral Large 4 is live in Otari](https://blog.mozilla.ai/mistral-large-4-is-live-in-otari/) (Oct 08, 2026)
-- [You Don’t Just Need Better AI. You Need Better Infrastructure.](https://blog.mozilla.ai/you-dont-just-need-better-ai-you-need-better-infrastructure/) (Oct 05, 2026)
-- [Benchmarking Local LLM Servers: llama.cpp, llamafile, LM Studio, and Ollama](https://blog.mozilla.ai/benchmarking-local-llm-servers-llama-cpp-llamafile-lm-studio-and-ollama/) (Sep 17, 2026)
 <!-- latest-news:end -->
