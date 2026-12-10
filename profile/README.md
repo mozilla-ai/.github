@@ -37,9 +37,9 @@ At [mozilla.ai](https://mozilla.ai), we believe the next generation of AI soluti
 
 ## Latest news
 <!-- latest-news:start -->
+- [Otari Subscriptions are now open to all](https://blog.mozilla.ai/otari-subscriptions-are-now-open-to-all/) (Dec 09, 2026)
 - [What Devs Wilding Hackathon taught us about Otari](https://blog.mozilla.ai/what-devs-wilding-hackathon-taught-us-about-otari/) (Dec 04, 2026)
 - [How to plug an open-weight model into your coding agent](https://blog.mozilla.ai/how-to-plug-an-open-weight-model-into-your-coding-agent/) (Nov 12, 2026)
 - [Otari Subscriptions: Making open-weight models the easy choice for coding](https://blog.mozilla.ai/otari-subscriptions-making-open-weight-models-the-easy-choice-for-coding/) (Nov 06, 2026)
 - [Otari by Mozilla AI: your operating system for AI governance](https://blog.mozilla.ai/otari-by-mozilla-ai-your-operating-system-for-ai-governance/) (Nov 04, 2026)
-- [Who searches the web for your agent?](https://blog.mozilla.ai/who-searches-the-web-for-your-agent/) (Oct 19, 2026)
 <!-- latest-news:end -->
