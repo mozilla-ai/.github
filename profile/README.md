@@ -6,7 +6,7 @@
 
 We’re building a future where AI works for you.
 
-At [mozilla.ai](https://mozilla.ai), we believe the next generation of AI solutions should be trustworthy, transparent, and controllable. That’s why we’re creating the infrastructure and products to build intelligent systems that align with your goals.
+At [mozilla AI](https://mozilla.ai), we believe the next generation of AI solutions should be trustworthy, transparent, and controllable. That’s why we’re creating the infrastructure and products to build intelligent systems that align with your goals.
 
 <p>
   <a href="https://www.linkedin.com/company/mozilla-ai/"><img src="./social-icons/linkedin.svg" alt="LinkedIn" width="18" /></a>
