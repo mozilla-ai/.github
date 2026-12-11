@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://mozilla.ai">
-    <img src="./mozilla-ai-logo.svg" alt="Mozilla.ai logo" width="280" />
+    <img src="./mozilla-AI-logo.svg" alt="Mozilla AI logo" width="280" />
   </a>
 </p>
 
